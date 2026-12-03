@@ -17,7 +17,7 @@ function App() {
 
       <p>I’m learning React in {currentYear}.</p>
 
-      <p>This is my first React component!</p>
+      <p><b><em>This is my first React component! style={{ rgb(255, 0, 0) }}</em></b></p>
 
     </div>
 
