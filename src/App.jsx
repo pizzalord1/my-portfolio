@@ -4,7 +4,7 @@ function App() {
 
   const yourName = "Your Name Here";
 
-  const currentYear = 2026;
+  const currentYear = 1598;
 
 
   return (
@@ -17,7 +17,7 @@ function App() {
 
       <p>I’m learning React in {currentYear}.</p>
 
-      <p><b><em style={{ color: 'rgb(255, 0, 0)' }}>This is my first React component! your 📦 arrived </em></b></p>
+      <p><b><em style={{ color: 'rgb(255, 0, 0)' }}>This is my first React component! your 📦 arrived frick bears 3 </em></b></p>
 
     </div>
 
