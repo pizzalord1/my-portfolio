@@ -1,5 +1,5 @@
 function Resume() {
-  return <p>Resume page.</p>
+  return <p>resume page</p>
 }
 
 export default Resume

@@ -1,5 +1,5 @@
 function About() {
-  return <p>About page.</p>
+  return <p>about page</p>
 }
 
 export default About

@@ -1,5 +1,5 @@
 function Work() {
-  return <p>Work page.</p>
+  return <p>work page</p>
 }
 
 export default Work
