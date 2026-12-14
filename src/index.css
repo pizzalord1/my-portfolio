@@ -6,7 +6,7 @@
   --border: rgb(229 228 231);
   --code-bg: rgb(244 243 236);
   --accent: rgb(170 59 255);
-  --accent-bg: rgb(170 59 255 / 10%);
+  --accent-bg: rgba(126, 212, 20, 0.1);
   --accent-border: rgb(170 59 255 / 50%);
   --social-bg: rgb(244 243 236 / 50%);
   --shadow:
