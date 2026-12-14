@@ -35,7 +35,7 @@ function About() {
 | |:::::||:::::| |
 | '=====''=====' |
 '----------------'`}</pre>
-        <Link className="basicButton" to="/">Back to home</Link>
+        <Link className="basicButton" to="/">home</Link>
       </main>
     </div>
   )
