@@ -4,10 +4,6 @@ function About() {
   return (
     <div className="about-me-page">
       <a className="skip-link" href="#main-content">Skip to main content</a>
-      <div className="compatibility-notice" role="status">
-        Compatibility notice: Some interactive features may not work.
-        Enable JavaScript or try a newer browser if something is missing.
-      </div>
       <main id="main-content">
         <h1>Hello, I'm Xavier. My pronouns are he/him.</h1>
         <h2>The song I'm interested in right now</h2>
