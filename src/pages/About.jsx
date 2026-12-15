@@ -7,6 +7,7 @@ function About() {
       <main id="main-content">
         <h1>Hello, I'm Xavier. My pronouns are he/him.</h1>
         <h2>The song I'm interested in right now</h2>
+        <h2> This page is also hosted on my website <a style={{ textDecoration: 'underline' }} href="https://pizzalord.online/AboutMe.html">here</a></h2>
         <div className="spotify-embed">
           <iframe
             title="Spotify music player"
